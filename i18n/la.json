@@ -1,0 +1,54 @@
+{
+ "tagline": "stationes ferriviariae maiores et minores",
+ "singular": "Statio ferriviaria",
+ "fields": {
+  "railway": "Genus",
+  "wheelchair": "Aditus sellae rotatili",
+  "toilets": "Latrina",
+  "operator": "Curator",
+  "opening_hours": "Horae",
+  "phone": "Telephonum"
+ },
+ "reports": {
+  "ok": "✅ Tramina hic consistunt",
+  "closed": "⛔ Clausa aut sine traminibus",
+  "damaged": "🛠️ Instrumenta fracta"
+ },
+ "landing": {
+  "headline": "Ubi est statio?",
+  "lead": "Stationes ferriviariae Romaniae secundum OpenStreetMap. Punctum in tabula non significat tramina ibi hodie consistere.",
+  "cards": [
+   [
+    "🚉",
+    "Stationes",
+    "Proximam inveni et navigationem aperi."
+   ],
+   [
+    "⛔",
+    "Nulla tramina?",
+    "Stationem clausam aut desertam nuntia."
+   ]
+  ],
+  "faq": [
+   [
+    "Ubi sunt horaria?",
+    "Apud societates ferriviarias aut in fontibus publicis CFR. Applicatio horaria non habet."
+   ],
+   [
+    "Suntne data completa?",
+    "Minime. Ex OpenStreetMap veniunt et quaedam omittere aut stationes veteres memorare possunt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "station": "statio",
+  "halt": "statio minor"
+ },
+ "filters": {
+  "wc": "🚻 Latrina",
+  "wheel": "♿ Pervium"
+ }
+}

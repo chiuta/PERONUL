@@ -1,0 +1,54 @@
+{
+ "tagline": "tren garları ve durakları",
+ "singular": "Gar ya da durak",
+ "fields": {
+  "railway": "Tür",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "toilets": "Tuvalet",
+  "operator": "İşletmeci",
+  "opening_hours": "Saatler",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Trenler duruyor",
+  "closed": "⛔ Kapalı ya da tren yok",
+  "damaged": "🛠️ Tesisler bozuk"
+ },
+ "landing": {
+  "headline": "Gar nerede?",
+  "lead": "OpenStreetMap'e göre Romanya'daki tren garları ve durakları. Haritadaki bir nokta, bugün orada tren durduğu anlamına gelmez.",
+  "cards": [
+   [
+    "🚉",
+    "Garlar ve duraklar",
+    "En yakınını bul ve navigasyonu aç."
+   ],
+   [
+    "⛔",
+    "Tren yok mu?",
+    "Kapalı ya da kullanılmayan durağı bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Sefer saatleri nerede?",
+    "Demiryolu işletmecilerinde ya da resmî CFR kaynaklarında. Uygulamada sefer saati yok."
+   ],
+   [
+    "Veriler tam mı?",
+    "Hayır. OpenStreetMap'ten gelir; eksikler olabilir ya da eski duraklar listelenebilir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "station": "gar",
+  "halt": "durak"
+ },
+ "filters": {
+  "wc": "🚻 Tuvalet",
+  "wheel": "♿ Erişilebilir"
+ }
+}

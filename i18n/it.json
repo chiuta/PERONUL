@@ -1,0 +1,54 @@
+{
+ "tagline": "stazioni e fermate ferroviarie",
+ "singular": "Stazione o fermata",
+ "fields": {
+  "railway": "Tipo",
+  "wheelchair": "Accesso in carrozzina",
+  "toilets": "Bagno",
+  "operator": "Gestore",
+  "opening_hours": "Orari",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ I treni fermano",
+  "closed": "⛔ Chiusa o senza treni",
+  "damaged": "🛠️ Servizi guasti"
+ },
+ "landing": {
+  "headline": "Dov’è la stazione?",
+  "lead": "Stazioni e fermate ferroviarie in Romania, secondo OpenStreetMap. Un punto sulla mappa non significa che oggi i treni vi fermino.",
+  "cards": [
+   [
+    "🚉",
+    "Stazioni e fermate",
+    "Trova la più vicina e apri la navigazione."
+   ],
+   [
+    "⛔",
+    "Niente treni?",
+    "Segnala una fermata chiusa o inutilizzata."
+   ]
+  ],
+  "faq": [
+   [
+    "Dove sono gli orari?",
+    "Presso le compagnie ferroviarie o le fonti ufficiali CFR. L’app non ha orari."
+   ],
+   [
+    "I dati sono completi?",
+    "No. Vengono da OpenStreetMap e possono avere lacune o elencare vecchie fermate."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "station": "stazione",
+  "halt": "fermata"
+ },
+ "filters": {
+  "wc": "🚻 Bagno",
+  "wheel": "♿ Accessibile"
+ }
+}

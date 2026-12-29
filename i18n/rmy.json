@@ -1,0 +1,54 @@
+{
+ "tagline": "trenosqe stàcie thaj ačhimata",
+ "singular": "Stàcia vaj ačhipen",
+ "fields": {
+  "railway": "Tipo",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "toilets": "Toaleta",
+  "operator": "Operatori",
+  "opening_hours": "Programo",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ E trenur ačhen athe",
+  "closed": "⛔ Phandli vaj bi trenenqo",
+  "damaged": "🛠️ Bută phagle"
+ },
+ "landing": {
+  "headline": "Kaj si i stàcia?",
+  "lead": "Trenosqe stàcie thaj ačhimata ande Rumùnia, pala OpenStreetMap. Jekh punkto pe harta na phenel kaj avdives ačhen othe e trenur.",
+  "cards": [
+   [
+    "🚉",
+    "Stàcie thaj ačhimata",
+    "Arakh i maj paśutni thaj phuter i navigàcia."
+   ],
+   [
+    "⛔",
+    "Naj trenur?",
+    "Phen kana jekh ačhipen si phandlo vaj na labărel pes."
+   ]
+  ],
+  "faq": [
+   [
+    "Kaj si o programo e trenenqo?",
+    "Kaθe e trenosqe operatorur vaj e oficiàlne CFR źrolur. I aplikàcia naj la programo."
+   ],
+   [
+    "E datură si pherde?",
+    "Na. Aven andar OpenStreetMap thaj śaj te falin bută vaj te aven purane ačhimata."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "station": "stàcia",
+  "halt": "ačhipen"
+ },
+ "filters": {
+  "wc": "🚻 Toaleta",
+  "wheel": "♿ Aresimasqi"
+ }
+}

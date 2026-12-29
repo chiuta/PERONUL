@@ -1,0 +1,54 @@
+{
+ "tagline": "estações e apeadeiros ferroviários",
+ "singular": "Estação ou apeadeiro",
+ "fields": {
+  "railway": "Tipo",
+  "wheelchair": "Acesso em cadeira de rodas",
+  "toilets": "Casa de banho",
+  "operator": "Operador",
+  "opening_hours": "Horário",
+  "phone": "Telefone"
+ },
+ "reports": {
+  "ok": "✅ Há comboios",
+  "closed": "⛔ Fechada ou sem comboios",
+  "damaged": "🛠️ Instalações avariadas"
+ },
+ "landing": {
+  "headline": "Onde é a estação?",
+  "lead": "Estações e apeadeiros na Roménia, segundo o OpenStreetMap. Um ponto no mapa não significa que hoje lá parem comboios.",
+  "cards": [
+   [
+    "🚉",
+    "Estações e apeadeiros",
+    "Encontra o mais próximo e abre a navegação."
+   ],
+   [
+    "⛔",
+    "Sem comboios?",
+    "Reporta um apeadeiro fechado ou sem uso."
+   ]
+  ],
+  "faq": [
+   [
+    "Onde estão os horários?",
+    "Nos operadores ferroviários ou nas fontes oficiais da CFR. A aplicação não tem horários."
+   ],
+   [
+    "Os dados estão completos?",
+    "Não. Vêm do OpenStreetMap e podem ter falhas ou incluir apeadeiros antigos."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "station": "estação",
+  "halt": "apeadeiro"
+ },
+ "filters": {
+  "wc": "🚻 WC",
+  "wheel": "♿ Acessível"
+ }
+}

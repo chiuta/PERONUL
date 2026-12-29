@@ -1,0 +1,54 @@
+{
+ "tagline": "demiryol vokzalları ve toqtavları",
+ "singular": "Vokzal yaki toqtav",
+ "fields": {
+  "railway": "Çeşit",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "toilets": "Ayaqyolu",
+  "operator": "İşletici",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Poyezdler toqtay",
+  "closed": "⛔ Qapalı yaki poyezd yoq",
+  "damaged": "🛠️ Cihazlar bozuq"
+ },
+ "landing": {
+  "headline": "Vokzal qayda?",
+  "lead": "Romaniyada demiryol vokzalları ve toqtavları, OpenStreetMap boyunca. Haritadaki noqta bugün anda poyezd toqtağanını bildirmey.",
+  "cards": [
+   [
+    "🚉",
+    "Vokzallar ve toqtavlar",
+    "Eñ yaqınını tap ve yol kösterüvni aç."
+   ],
+   [
+    "⛔",
+    "Poyezd yoqmı?",
+    "Qapalı yaki qullanılmağan toqtavnı bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Poyezd cedveli qayda?",
+    "Demiryol şirketlerinde yaki resmiy CFR menbalarında. Programmada cedvel yoq."
+   ],
+   [
+    "Malümat tolumı?",
+    "Yoq. O, OpenStreetMap'ten kele, eksikler yaki eski toqtavlar olmaq mümkün."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "station": "vokzal",
+  "halt": "toqtav"
+ },
+ "filters": {
+  "wc": "🚻 Ayaqyolu",
+  "wheel": "♿ İrişimli"
+ }
+}

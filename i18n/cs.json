@@ -1,0 +1,54 @@
+{
+ "tagline": "nádraží a železniční zastávky",
+ "singular": "Stanice nebo zastávka",
+ "fields": {
+  "railway": "Typ",
+  "wheelchair": "Přístup na vozíku",
+  "toilets": "Toaleta",
+  "operator": "Provozovatel",
+  "opening_hours": "Otevírací doba",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Vlaky tu staví",
+  "closed": "⛔ Zavřeno nebo bez vlaků",
+  "damaged": "🛠️ Rozbité zázemí"
+ },
+ "landing": {
+  "headline": "Kde je nádraží?",
+  "lead": "Železniční stanice a zastávky v Rumunsku podle OpenStreetMap. Bod na mapě neznamená, že tam dnes staví vlaky.",
+  "cards": [
+   [
+    "🚉",
+    "Stanice a zastávky",
+    "Najděte nejbližší a spusťte navigaci."
+   ],
+   [
+    "⛔",
+    "Nejezdí vlaky?",
+    "Nahlaste zavřenou nebo nevyužívanou zastávku."
+   ]
+  ],
+  "faq": [
+   [
+    "Kde najdu jízdní řády?",
+    "U železničních dopravců nebo v oficiálních zdrojích CFR. Aplikace jízdní řády nemá."
+   ],
+   [
+    "Jsou data úplná?",
+    "Ne. Pocházejí z OpenStreetMap, mohou v nich chybět místa nebo být uvedené staré zastávky."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "station": "stanice",
+  "halt": "zastávka"
+ },
+ "filters": {
+  "wc": "🚻 Toaleta",
+  "wheel": "♿ Bezbariérové"
+ }
+}

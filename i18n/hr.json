@@ -1,0 +1,54 @@
+{
+ "tagline": "željeznički kolodvori i stajališta",
+ "singular": "Kolodvor ili stajalište",
+ "fields": {
+  "railway": "Vrsta",
+  "wheelchair": "Pristup kolicima",
+  "toilets": "WC",
+  "operator": "Upravitelj",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Vlakovi staju",
+  "closed": "⛔ Zatvoreno ili nema vlakova",
+  "damaged": "🛠️ Pokvarena oprema"
+ },
+ "landing": {
+  "headline": "Gdje je kolodvor?",
+  "lead": "Željeznički kolodvori i stajališta u Rumunjskoj prema OpenStreetMap. Točka na karti ne znači da ondje danas staju vlakovi.",
+  "cards": [
+   [
+    "🚉",
+    "Kolodvori i stajališta",
+    "Pronađi najbliže i otvori navigaciju."
+   ],
+   [
+    "⛔",
+    "Nema vlakova?",
+    "Prijavi zatvoreno ili napušteno stajalište."
+   ]
+  ],
+  "faq": [
+   [
+    "Gdje su vozni redovi?",
+    "Kod željezničkih prijevoznika ili u službenim izvorima CFR-a. Aplikacija nema vozne redove."
+   ],
+   [
+    "Jesu li podaci potpuni?",
+    "Ne. Dolaze iz OpenStreetMap, pa nešto može nedostajati ili se mogu navoditi stara stajališta."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "station": "kolodvor",
+  "halt": "stajalište"
+ },
+ "filters": {
+  "wc": "🚻 WC",
+  "wheel": "♿ Pristupačno"
+ }
+}

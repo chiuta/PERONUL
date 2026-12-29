@@ -1,0 +1,54 @@
+{
+ "tagline": "stacje i przystanki kolejowe",
+ "singular": "Stacja lub przystanek",
+ "fields": {
+  "railway": "Typ",
+  "wheelchair": "Dostęp dla wózków",
+  "toilets": "Toaleta",
+  "operator": "Operator",
+  "opening_hours": "Godziny",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Pociągi się zatrzymują",
+  "closed": "⛔ Zamknięta lub bez pociągów",
+  "damaged": "🛠️ Zepsute wyposażenie"
+ },
+ "landing": {
+  "headline": "Gdzie jest dworzec?",
+  "lead": "Stacje i przystanki kolejowe w Rumunii według OpenStreetMap. Punkt na mapie nie oznacza, że dziś zatrzymują się tam pociągi.",
+  "cards": [
+   [
+    "🚉",
+    "Stacje i przystanki",
+    "Znajdź najbliższy punkt i włącz nawigację."
+   ],
+   [
+    "⛔",
+    "Brak pociągów?",
+    "Zgłoś zamknięty lub nieużywany przystanek."
+   ]
+  ],
+  "faq": [
+   [
+    "Gdzie są rozkłady jazdy?",
+    "U przewoźników kolejowych lub w oficjalnych źródłach CFR. Aplikacja nie ma rozkładów."
+   ],
+   [
+    "Czy dane są kompletne?",
+    "Nie. Pochodzą z OpenStreetMap i mogą mieć braki albo zawierać dawne przystanki."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "station": "stacja",
+  "halt": "przystanek kolejowy"
+ },
+ "filters": {
+  "wc": "🚻 Toaleta",
+  "wheel": "♿ Dostępne"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "stacione dhe ndalesa treni",
+ "singular": "Stacion ose ndalesë",
+ "fields": {
+  "railway": "Lloji",
+  "wheelchair": "Qasje me karrocë",
+  "toilets": "Tualet",
+  "operator": "Operatori",
+  "opening_hours": "Orari",
+  "phone": "Telefoni"
+ },
+ "reports": {
+  "ok": "✅ Trenat ndalojnë",
+  "closed": "⛔ Mbyllur ose pa trena",
+  "damaged": "🛠️ Pajisje të prishura"
+ },
+ "landing": {
+  "headline": "Ku është stacioni?",
+  "lead": "Stacione dhe ndalesa treni në Rumani, sipas OpenStreetMap. Një pikë në hartë nuk do të thotë që sot trenat ndalojnë aty.",
+  "cards": [
+   [
+    "🚉",
+    "Stacione dhe ndalesa",
+    "Gjej më të afërtin dhe hap navigimin."
+   ],
+   [
+    "⛔",
+    "S'ka trena?",
+    "Raporto një ndalesë të mbyllur ose të papërdorur."
+   ]
+  ],
+  "faq": [
+   [
+    "Ku janë oraret e trenave?",
+    "Te operatorët hekurudhorë ose te burimet zyrtare të CFR. Aplikacioni nuk ka orare."
+   ],
+   [
+    "A janë të dhënat të plota?",
+    "Jo. Vijnë nga OpenStreetMap dhe mund të kenë mangësi ose ndalesa të vjetra."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "station": "stacion",
+  "halt": "ndalesë"
+ },
+ "filters": {
+  "wc": "🚻 Tualet",
+  "wheel": "♿ Me qasje"
+ }
+}

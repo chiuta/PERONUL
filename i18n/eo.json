@@ -1,0 +1,54 @@
+{
+ "tagline": "stacidomoj kaj haltejoj",
+ "singular": "Stacidomo aŭ haltejo",
+ "fields": {
+  "railway": "Speco",
+  "wheelchair": "Rulseĝa aliro",
+  "toilets": "Necesejo",
+  "operator": "Funkciiganto",
+  "opening_hours": "Horaro",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Trajnoj haltas",
+  "closed": "⛔ Fermita aŭ sen trajnoj",
+  "damaged": "🛠️ Difektitaj instalaĵoj"
+ },
+ "landing": {
+  "headline": "Kie estas la stacidomo?",
+  "lead": "Stacidomoj kaj fervojaj haltejoj en Rumanio, laŭ OpenStreetMap. Punkto sur la mapo ne signifas, ke trajnoj hodiaŭ haltas tie.",
+  "cards": [
+   [
+    "🚉",
+    "Stacidomoj kaj haltejoj",
+    "Trovu la plej proksiman kaj malfermu navigadon."
+   ],
+   [
+    "⛔",
+    "Neniuj trajnoj?",
+    "Raportu fermitan aŭ neuzatan haltejon."
+   ]
+  ],
+  "faq": [
+   [
+    "Kie estas la horaroj de trajnoj?",
+    "Ĉe la fervojaj kompanioj aŭ oficialaj fontoj de CFR. La aplikaĵo ne havas horarojn."
+   ],
+   [
+    "Ĉu la datumoj estas kompletaj?",
+    "Ne. Ili venas el OpenStreetMap, kie povas manki aferoj aŭ aperi malnovaj haltejoj."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "station": "stacidomo",
+  "halt": "haltejo"
+ },
+ "filters": {
+  "wc": "🚻 Necesejo",
+  "wheel": "♿ Alirebla"
+ }
+}
