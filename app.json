@@ -1,0 +1,294 @@
+{
+  "id": "peronul",
+  "name": "PERONUL",
+  "tagline": "gări și halte",
+  "singular": "Gară sau haltă",
+  "icon": "🚉",
+  "color": "#283593",
+  "data": "https://chiuta.ro/vatra-date/peronul/",
+  "tag": "vatra-peronul",
+  "version": "0.6.0",
+  "fields": {
+    "railway": "Tip",
+    "wheelchair": "Acces cu scaun rulant",
+    "toilets": "Toaletă",
+    "operator": "Operator",
+    "opening_hours": "Program",
+    "phone": "Telefon"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "station": "gară",
+    "halt": "haltă"
+  },
+  "reports": {
+    "ok": "✅ Opresc trenuri",
+    "closed": "⛔ Închisă sau fără trenuri",
+    "damaged": "🛠️ Dotări stricate"
+  },
+  "bad": [
+    "closed"
+  ],
+  "filters": [
+    {
+      "id": "wc",
+      "tag": "toilets",
+      "value": "yes",
+      "label": "🚻 Toaletă"
+    },
+    {
+      "id": "wheel",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibilă"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "railway stations and halts",
+      "singular": "Station or halt",
+      "fields": {
+        "railway": "Type",
+        "wheelchair": "Wheelchair access",
+        "toilets": "Toilet",
+        "operator": "Operator",
+        "opening_hours": "Hours",
+        "phone": "Phone"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "station": "station",
+        "halt": "halt"
+      },
+      "reports": {
+        "ok": "✅ Trains stop here",
+        "closed": "⛔ Closed or no trains",
+        "damaged": "🛠️ Facilities broken"
+      },
+      "filters": {
+        "wc": "🚻 Toilet",
+        "wheel": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "vasútállomások és megállóhelyek",
+      "singular": "Állomás vagy megálló",
+      "fields": {
+        "railway": "Típus",
+        "wheelchair": "Kerekesszékkel",
+        "toilets": "Mosdó",
+        "operator": "Üzemeltető",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "station": "állomás",
+        "halt": "megállóhely"
+      },
+      "reports": {
+        "ok": "✅ Megállnak a vonatok",
+        "closed": "⛔ Zárva vagy nincs vonat",
+        "damaged": "🛠️ Hibás berendezések"
+      },
+      "filters": {
+        "wc": "🚻 Mosdó",
+        "wheel": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "Bahnhöfe und Haltepunkte",
+      "singular": "Bahnhof oder Haltepunkt",
+      "fields": {
+        "railway": "Art",
+        "wheelchair": "Rollstuhlzugang",
+        "toilets": "WC",
+        "operator": "Betreiber",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "station": "Bahnhof",
+        "halt": "Haltepunkt"
+      },
+      "reports": {
+        "ok": "✅ Züge halten",
+        "closed": "⛔ Geschlossen oder keine Züge",
+        "damaged": "🛠️ Ausstattung defekt"
+      },
+      "filters": {
+        "wc": "🚻 WC",
+        "wheel": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "gares et haltes",
+      "singular": "Gare ou halte",
+      "fields": {
+        "railway": "Type",
+        "wheelchair": "Accès fauteuil",
+        "toilets": "Toilettes",
+        "operator": "Exploitant",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "station": "gare",
+        "halt": "halte"
+      },
+      "reports": {
+        "ok": "✅ Des trains s’arrêtent",
+        "closed": "⛔ Fermée ou sans trains",
+        "damaged": "🛠️ Équipements hors service"
+      },
+      "filters": {
+        "wc": "🚻 Toilettes",
+        "wheel": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde e gara?",
+      "lead": "Gări și halte din România, după OpenStreetMap. Un punct pe hartă nu înseamnă că azi opresc trenuri acolo.",
+      "cards": [
+        [
+          "🚉",
+          "Gări și halte",
+          "Găsești cel mai apropiat punct și deschizi navigația."
+        ],
+        [
+          "⛔",
+          "Fără trenuri?",
+          "Raportezi o haltă închisă sau nefolosită."
+        ]
+      ],
+      "faq": [
+        [
+          "Unde văd mersul trenurilor?",
+          "La operatorii feroviari sau în sursele oficiale CFR. Aplicația nu are orare."
+        ],
+        [
+          "Datele sunt complete?",
+          "Nu. Vin din OpenStreetMap și pot avea lipsuri sau halte vechi."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where is the station?",
+      "lead": "Railway stations and halts in Romania, per OpenStreetMap. A point on the map does not mean trains stop there today.",
+      "cards": [
+        [
+          "🚉",
+          "Stations and halts",
+          "Find the nearest one and open navigation."
+        ],
+        [
+          "⛔",
+          "No trains?",
+          "Report a closed or unused halt."
+        ]
+      ],
+      "faq": [
+        [
+          "Where are the timetables?",
+          "With the rail operators or official CFR sources. The app has no timetables."
+        ],
+        [
+          "Is the data complete?",
+          "No. It comes from OpenStreetMap and may miss things or list old halts."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol az állomás?",
+      "lead": "Romániai vasútállomások és megállóhelyek az OpenStreetMap szerint. A térképpont nem jelenti, hogy ma megáll ott vonat.",
+      "cards": [
+        [
+          "🚉",
+          "Állomások",
+          "Keresd meg a legközelebbit, és indíts navigációt."
+        ],
+        [
+          "⛔",
+          "Nincs vonat?",
+          "Jelentsd a bezárt vagy használaton kívüli megállót."
+        ]
+      ],
+      "faq": [
+        [
+          "Hol a menetrend?",
+          "A vasúttársaságoknál vagy a CFR hivatalos forrásaiban. Az alkalmazásban nincs menetrend."
+        ],
+        [
+          "Teljesek az adatok?",
+          "Nem. Az OpenStreetMapből származnak, hiányosak vagy elavultak lehetnek."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo ist der Bahnhof?",
+      "lead": "Bahnhöfe und Haltepunkte in Rumänien laut OpenStreetMap. Ein Punkt heißt nicht, dass dort heute Züge halten.",
+      "cards": [
+        [
+          "🚉",
+          "Bahnhöfe",
+          "Den nächsten finden und die Navigation öffnen."
+        ],
+        [
+          "⛔",
+          "Keine Züge?",
+          "Geschlossene oder ungenutzte Haltepunkte melden."
+        ]
+      ],
+      "faq": [
+        [
+          "Wo sind die Fahrpläne?",
+          "Bei den Bahnbetreibern oder offiziellen CFR-Quellen. Die App hat keine Fahrpläne."
+        ],
+        [
+          "Sind die Daten vollständig?",
+          "Nein. Sie stammen aus OpenStreetMap und können Lücken oder alte Halte enthalten."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où est la gare ?",
+      "lead": "Gares et haltes de Roumanie selon OpenStreetMap. Un point sur la carte ne signifie pas que des trains s’y arrêtent aujourd’hui.",
+      "cards": [
+        [
+          "🚉",
+          "Gares et haltes",
+          "Trouvez la plus proche et lancez la navigation."
+        ],
+        [
+          "⛔",
+          "Aucun train ?",
+          "Signalez une halte fermée ou inutilisée."
+        ]
+      ],
+      "faq": [
+        [
+          "Où voir les horaires ?",
+          "Auprès des opérateurs ferroviaires ou des sources officielles CFR. L’application n’en a pas."
+        ],
+        [
+          "Les données sont-elles complètes ?",
+          "Non. Elles viennent d’OpenStreetMap, avec des manques ou d’anciennes haltes."
+        ]
+      ]
+    }
+  }
+}
