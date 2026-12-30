@@ -1,0 +1,54 @@
+{
+ "tagline": "stesen dan perhentian kereta api",
+ "singular": "Stesen atau perhentian",
+ "fields": {
+  "railway": "Jenis",
+  "wheelchair": "Akses kerusi roda",
+  "toilets": "Tandas",
+  "operator": "Pengendali",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Kereta api berhenti di sini",
+  "closed": "⛔ Ditutup atau tiada kereta api",
+  "damaged": "🛠️ Kemudahan rosak"
+ },
+ "landing": {
+  "headline": "Di mana stesennya?",
+  "lead": "Stesen dan perhentian kereta api di Romania menurut OpenStreetMap. Titik di peta tidak bermakna kereta api berhenti di situ hari ini.",
+  "cards": [
+   [
+    "🚉",
+    "Stesen dan perhentian",
+    "Cari yang terdekat dan buka navigasi."
+   ],
+   [
+    "⛔",
+    "Tiada kereta api?",
+    "Laporkan perhentian yang ditutup atau tidak digunakan."
+   ]
+  ],
+  "faq": [
+   [
+    "Di mana jadualnya?",
+    "Pada pengendali kereta api atau sumber rasmi CFR. Aplikasi tiada jadual kereta api."
+   ],
+   [
+    "Adakah data lengkap?",
+    "Tidak. Ia daripada OpenStreetMap; mungkin ada yang tiada atau perhentian lama."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "station": "stesen",
+  "halt": "perhentian"
+ },
+ "filters": {
+  "wc": "🚻 Tandas",
+  "wheel": "♿ Mudah diakses"
+ }
+}
