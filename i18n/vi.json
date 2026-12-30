@@ -1,0 +1,54 @@
+{
+ "tagline": "ga và trạm tàu",
+ "singular": "Ga hoặc trạm",
+ "fields": {
+  "railway": "Loại",
+  "wheelchair": "Lối cho xe lăn",
+  "toilets": "Nhà vệ sinh",
+  "operator": "Đơn vị vận hành",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại"
+ },
+ "reports": {
+  "ok": "✅ Tàu có dừng ở đây",
+  "closed": "⛔ Đóng hoặc không có tàu",
+  "damaged": "🛠️ Tiện ích hỏng"
+ },
+ "landing": {
+  "headline": "Ga ở đâu?",
+  "lead": "Ga và trạm tàu ở Romania theo OpenStreetMap. Có điểm trên bản đồ không có nghĩa là hôm nay tàu dừng ở đó.",
+  "cards": [
+   [
+    "🚉",
+    "Ga và trạm",
+    "Tìm nơi gần nhất và mở chỉ đường."
+   ],
+   [
+    "⛔",
+    "Không có tàu?",
+    "Báo trạm đã đóng hoặc không dùng."
+   ]
+  ],
+  "faq": [
+   [
+    "Giờ tàu ở đâu?",
+    "Ở các hãng đường sắt hoặc nguồn chính thức của CFR. Ứng dụng không có giờ tàu."
+   ],
+   [
+    "Dữ liệu có đầy đủ không?",
+    "Không. Lấy từ OpenStreetMap nên có thể thiếu hoặc còn trạm cũ."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "station": "ga",
+  "halt": "trạm"
+ },
+ "filters": {
+  "wc": "🚻 Nhà vệ sinh",
+  "wheel": "♿ Dễ tiếp cận"
+ }
+}

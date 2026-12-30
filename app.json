@@ -7,7 +7,7 @@
   "color": "#283593",
   "data": "https://chiuta.ro/vatra-date/peronul/",
   "tag": "vatra-peronul",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "fields": {
     "railway": "Tip",
     "wheelchair": "Acces cu scaun rulant",
