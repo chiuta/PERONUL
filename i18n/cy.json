@@ -1,0 +1,54 @@
+{
+ "tagline": "gorsafoedd ac arosfannau rheilffordd",
+ "singular": "Gorsaf neu arhosfan",
+ "fields": {
+  "railway": "Math",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "toilets": "Toiled",
+  "operator": "Gweithredwr",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn"
+ },
+ "reports": {
+  "ok": "✅ Mae trenau'n stopio yma",
+  "closed": "⛔ Ar gau neu ddim trenau",
+  "damaged": "🛠️ Cyfleusterau wedi torri"
+ },
+ "landing": {
+  "headline": "Ble mae'r orsaf?",
+  "lead": "Gorsafoedd ac arosfannau rheilffordd yn Rwmania, yn ôl OpenStreetMap. Nid yw pwynt ar y map yn golygu bod trenau'n stopio yno heddiw.",
+  "cards": [
+   [
+    "🚉",
+    "Gorsafoedd ac arosfannau",
+    "Dewch o hyd i'r agosaf ac agor y llywio."
+   ],
+   [
+    "⛔",
+    "Dim trenau?",
+    "Rhowch wybod am arhosfan ar gau neu nas defnyddir."
+   ]
+  ],
+  "faq": [
+   [
+    "Ble mae'r amserlenni?",
+    "Gyda'r cwmnïau trenau neu ffynonellau swyddogol CFR. Nid oes amserlenni yn yr ap."
+   ],
+   [
+    "Ydy'r data'n gyflawn?",
+    "Nac ydy. Daw o OpenStreetMap a gall fethu pethau neu restru hen arosfannau."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "station": "gorsaf",
+  "halt": "arhosfan"
+ },
+ "filters": {
+  "wc": "🚻 Toiled",
+  "wheel": "♿ Hygyrch"
+ }
+}

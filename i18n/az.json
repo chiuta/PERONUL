@@ -1,0 +1,54 @@
+{
+ "tagline": "dəmir yolu stansiyaları və dayanacaq məntəqələri",
+ "singular": "Stansiya və ya dayanacaq məntəqəsi",
+ "fields": {
+  "railway": "Növ",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "toilets": "Tualet",
+  "operator": "Operator",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Qatarlar burada dayanır",
+  "closed": "⛔ Bağlıdır və ya qatar yoxdur",
+  "damaged": "🛠️ Qurğular sınıqdır"
+ },
+ "landing": {
+  "headline": "Stansiya haradadır?",
+  "lead": "Rumıniyadakı dəmir yolu stansiyaları və dayanacaq məntəqələri, OpenStreetMap üzrə. Xəritədəki nöqtə bu gün qatarların orada dayandığı demək deyil.",
+  "cards": [
+   [
+    "🚉",
+    "Stansiyalar və dayanacaqlar",
+    "Ən yaxınını tapın və naviqasiyanı açın."
+   ],
+   [
+    "⛔",
+    "Qatar yoxdur?",
+    "Bağlı və ya istifadəsiz dayanacaq məntəqəsi barədə bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Hərəkət cədvəlləri haradadır?",
+    "Dəmir yolu operatorlarında və ya rəsmi CFR mənbələrində. Tətbiqdə hərəkət cədvəli yoxdur."
+   ],
+   [
+    "Məlumat tamdırmı?",
+    "Xeyr. O, OpenStreetMap-dən götürülür və bəzi şeylər çatışmaya, köhnə dayanacaqlar isə siyahıda qala bilər."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "station": "stansiya",
+  "halt": "dayanacaq məntəqəsi"
+ },
+ "filters": {
+  "wc": "🚻 Tualet",
+  "wheel": "♿ Əlçatan"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "lestarstöðvar og viðkomustaðir",
+ "singular": "Stöð eða viðkomustaður",
+ "fields": {
+  "railway": "Tegund",
+  "wheelchair": "Hjólastólaaðgengi",
+  "toilets": "Salerni",
+  "operator": "Rekstraraðili",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími"
+ },
+ "reports": {
+  "ok": "✅ Lestir stoppa hér",
+  "closed": "⛔ Lokað eða engar lestir",
+  "damaged": "🛠️ Aðstaða biluð"
+ },
+ "landing": {
+  "headline": "Hvar er stöðin?",
+  "lead": "Lestarstöðvar og viðkomustaðir í Rúmeníu samkvæmt OpenStreetMap. Punktur á kortinu þýðir ekki að lestir stoppi þar í dag.",
+  "cards": [
+   [
+    "🚉",
+    "Stöðvar og viðkomustaðir",
+    "Finndu þá næstu og opnaðu leiðsögn."
+   ],
+   [
+    "⛔",
+    "Engar lestir?",
+    "Tilkynntu lokaðan eða ónotaðan viðkomustað."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvar eru tímatöflurnar?",
+    "Hjá lestarfyrirtækjunum eða í opinberum heimildum CFR. Appið hefur engar tímatöflur."
+   ],
+   [
+    "Eru gögnin tæmandi?",
+    "Nei. Þau koma úr OpenStreetMap og þar getur ýmislegt vantað eða gamlir viðkomustaðir verið skráðir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "station": "stöð",
+  "halt": "viðkomustaður"
+ },
+ "filters": {
+  "wc": "🚻 Salerni",
+  "wheel": "♿ Aðgengilegt"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "stasyon û rawestgehên trênê",
+ "singular": "Stasyon an rawestgeh",
+ "fields": {
+  "railway": "Cure",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "toilets": "Destşo",
+  "operator": "Operator",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Trên li vir radiwestin",
+  "closed": "⛔ Girtî an trên tune",
+  "damaged": "🛠️ Amûrên xizmetê xerabe ne"
+ },
+ "landing": {
+  "headline": "Stasyon li ku ye?",
+  "lead": "Stasyon û rawestgehên trênê yên li Romanyayê, li gorî OpenStreetMap. Xaleke li ser nexşeyê nayê wê wateyê ku îro trên li wir radiwestin.",
+  "cards": [
+   [
+    "🚉",
+    "Stasyon û rawestgeh",
+    "Ya herî nêzîk bibîne û rêberiyê veke."
+   ],
+   [
+    "⛔",
+    "Trên tune?",
+    "Rawestgeheke girtî an nayê bikaranîn ragihîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Demjimêrên trênan li ku ne?",
+    "Li cem şîrketên rêhesinê an çavkaniyên fermî yên CFR. Di sepanê de demjimêrên trênan tune ne."
+   ],
+   [
+    "Dane temam in?",
+    "Na. Ew ji OpenStreetMap tên û dibe ku tiştan kêm bihêlin an rawestgehên kevn rêz bikin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "station": "stasyon",
+  "halt": "rawestgeh"
+ },
+ "filters": {
+  "wc": "🚻 Destşo",
+  "wheel": "♿ Gihîştbar"
+ }
+}

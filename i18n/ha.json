@@ -1,0 +1,54 @@
+{
+ "tagline": "tashoshin jirgin ƙasa da wuraren tsayawa",
+ "singular": "Tasha ko wurin tsayawa",
+ "fields": {
+  "railway": "Iri",
+  "wheelchair": "Shigar keken guragu",
+  "toilets": "Ban ɗaki",
+  "operator": "Mai gudanarwa",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya"
+ },
+ "reports": {
+  "ok": "✅ Jirage suna tsayawa a nan",
+  "closed": "⛔ A rufe ko babu jirage",
+  "damaged": "🛠️ Kayan aiki sun lalace"
+ },
+ "landing": {
+  "headline": "Ina tashar take?",
+  "lead": "Tashoshin jirgin ƙasa da wuraren tsayawa a Romania, bisa OpenStreetMap. Alama a taswira ba ta nufin jirage suna tsayawa a can yau.",
+  "cards": [
+   [
+    "🚉",
+    "Tashoshi da wuraren tsayawa",
+    "Nemo mafi kusa sannan ka buɗe kewayawa."
+   ],
+   [
+    "⛔",
+    "Babu jirage?",
+    "Ba da rahoton wurin tsayawa da aka rufe ko ba a amfani da shi."
+   ]
+  ],
+  "faq": [
+   [
+    "Ina jadawalin lokutan tafiya?",
+    "Wurin kamfanonin jirgin ƙasa ko majiyoyin CFR na hukuma. Manhajar ba ta da jadawali."
+   ],
+   [
+    "Bayanan sun cika?",
+    "A'a. Daga OpenStreetMap suke, suna iya rasa wasu abubuwa ko su lissafa tsofaffin wuraren tsayawa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "station": "tasha",
+  "halt": "wurin tsayawa"
+ },
+ "filters": {
+  "wc": "🚻 Ban ɗaki",
+  "wheel": "♿ Ana iya shiga"
+ }
+}

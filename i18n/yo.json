@@ -1,0 +1,54 @@
+{
+ "tagline": "àwọn ibùdó àti ibi ìdúró ọkọ̀ ojú-irin",
+ "singular": "Ibùdó tàbí ibi ìdúró",
+ "fields": {
+  "railway": "Irú",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "toilets": "Ilé ìgbọ̀nsẹ̀",
+  "operator": "Olùṣàkóso",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù"
+ },
+ "reports": {
+  "ok": "✅ Ọkọ̀ ojú-irin ń dúró níbí",
+  "closed": "⛔ Ó ti pa tàbí kò sí ọkọ̀ ojú-irin",
+  "damaged": "🛠️ Àwọn ohun èlò bàjẹ́"
+ },
+ "landing": {
+  "headline": "Níbo ni ibùdó náà wà?",
+  "lead": "Àwọn ibùdó àti ibi ìdúró ọkọ̀ ojú-irin ní Romania, gẹ́gẹ́ bí OpenStreetMap. Ojú-ibi lórí máàpù kò túmọ̀ sí pé ọkọ̀ ojú-irin ń dúró níbẹ̀ lónìí.",
+  "cards": [
+   [
+    "🚉",
+    "Àwọn ibùdó àti ibi ìdúró",
+    "Wá èyí tó súnmọ́ jù kí o sì ṣí atọ́nà."
+   ],
+   [
+    "⛔",
+    "Kò sí ọkọ̀ ojú-irin?",
+    "Jábọ̀ ibi ìdúró tó ti pa tàbí tí a kò lò mọ́."
+   ]
+  ],
+  "faq": [
+   [
+    "Níbo ni àwọn ìlànà àkókò wà?",
+    "Lọ́dọ̀ àwọn ilé-iṣẹ́ ọkọ̀ ojú-irin tàbí àwọn orísun CFR tó jẹ́ ti ìjọba. Áàpù náà kò ní ìlànà àkókò."
+   ],
+   [
+    "Ṣé dátà náà pé?",
+    "Rárá. Ó wá láti OpenStreetMap, ó sì lè fo àwọn nǹkan kan tàbí kí ó to àwọn ibi ìdúró àtijọ́."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "station": "ibùdó",
+  "halt": "ibi ìdúró"
+ },
+ "filters": {
+  "wc": "🚻 Ilé ìgbọ̀nsẹ̀",
+  "wheel": "♿ Ó ṣeé dé"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "Garen an Haltestellen vun der Eisebunn",
+ "singular": "Gare oder Haltestell",
+ "fields": {
+  "railway": "Typ",
+  "wheelchair": "Zougang mam Rollstull",
+  "toilets": "Toilette",
+  "operator": "Bedreiwer",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Zich halen hei",
+  "closed": "⛔ Zou oder keng Zich",
+  "damaged": "🛠️ Ariichtunge futti"
+ },
+ "landing": {
+  "headline": "Wou ass d'Gare?",
+  "lead": "Garen an Haltestellen a Rumänien, no OpenStreetMap. E Punkt op der Kaart heescht net, datt d'Zich haut do halen.",
+  "cards": [
+   [
+    "🚉",
+    "Garen an Haltestellen",
+    "Fannt déi noost a start d'Navigatioun."
+   ],
+   [
+    "⛔",
+    "Keng Zich?",
+    "Mellt eng zou oder net méi benotzt Haltestell."
+   ]
+  ],
+  "faq": [
+   [
+    "Wou sinn d'Fuerpläng?",
+    "Bei den Eisebunnsbedreiwer oder den offizielle Quelle vun der CFR. D'App huet keng Fuerpläng."
+   ],
+   [
+    "Sinn d'Date komplett?",
+    "Nee. Si kommen aus OpenStreetMap a kënnen onvollstänneg sinn oder al Haltestellen oplëschten."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "station": "Gare",
+  "halt": "Haltestell"
+ },
+ "filters": {
+  "wc": "🚻 Toilette",
+  "wheel": "♿ Zougänglech"
+ }
+}

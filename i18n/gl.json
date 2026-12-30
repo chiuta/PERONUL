@@ -1,0 +1,54 @@
+{
+ "tagline": "estacións de tren e apeadeiros",
+ "singular": "Estación ou apeadeiro",
+ "fields": {
+  "railway": "Tipo",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "toilets": "Aseo",
+  "operator": "Operador",
+  "opening_hours": "Horario",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Aquí paran trens",
+  "closed": "⛔ Pechado ou sen trens",
+  "damaged": "🛠️ Instalacións avariadas"
+ },
+ "landing": {
+  "headline": "Onde está a estación?",
+  "lead": "Estacións de tren e apeadeiros de Romanía, segundo OpenStreetMap. Un punto no mapa non significa que alí paren trens hoxe.",
+  "cards": [
+   [
+    "🚉",
+    "Estacións e apeadeiros",
+    "Atopa a máis próxima e abre a navegación."
+   ],
+   [
+    "⛔",
+    "Non hai trens?",
+    "Comunica un apeadeiro pechado ou sen uso."
+   ]
+  ],
+  "faq": [
+   [
+    "Onde están os horarios?",
+    "Nas operadoras ferroviarias ou nas fontes oficiais de CFR. A aplicación non ten horarios de trens."
+   ],
+   [
+    "Están completos os datos?",
+    "Non. Veñen de OpenStreetMap e poden omitir cousas ou incluír apeadeiros antigos."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "station": "estación",
+  "halt": "apeadeiro"
+ },
+ "filters": {
+  "wc": "🚻 Aseo",
+  "wheel": "♿ Accesible"
+ }
+}

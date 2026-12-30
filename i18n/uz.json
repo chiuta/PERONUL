@@ -1,0 +1,54 @@
+{
+ "tagline": "temir yoʻl stansiyalari va bekatlari",
+ "singular": "Stansiya yoki bekat",
+ "fields": {
+  "railway": "Turi",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "toilets": "Hojatxona",
+  "operator": "Operator",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Poyezdlar toʻxtaydi",
+  "closed": "⛔ Yopiq yoki poyezd yoʻq",
+  "damaged": "🛠️ Qulayliklar buzilgan"
+ },
+ "landing": {
+  "headline": "Stansiya qayerda?",
+  "lead": "Ruminiyadagi temir yoʻl stansiyalari va bekatlari, OpenStreetMap boʻyicha. Xaritadagi nuqta bugun u yerda poyezd toʻxtaydi degani emas.",
+  "cards": [
+   [
+    "🚉",
+    "Stansiya va bekatlar",
+    "Eng yaqinini toping va navigatsiyani oching."
+   ],
+   [
+    "⛔",
+    "Poyezd yoʻqmi?",
+    "Yopiq yoki ishlatilmayotgan bekat haqida xabar bering."
+   ]
+  ],
+  "faq": [
+   [
+    "Poyezd jadvallari qayerda?",
+    "Temir yoʻl tashuvchilarida yoki rasmiy CFR manbalarida. Ilovada jadvallar yoʻq."
+   ],
+   [
+    "Maʼlumotlar toʻliqmi?",
+    "Yoʻq. Ular OpenStreetMapʼdan olinadi: baʼzi narsalar tushib qolgan yoki eski bekatlar koʻrsatilgan boʻlishi mumkin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "station": "stansiya",
+  "halt": "bekat"
+ },
+ "filters": {
+  "wc": "🚻 Hojatxona",
+  "wheel": "♿ Qulay kirish"
+ }
+}

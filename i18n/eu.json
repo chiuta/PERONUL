@@ -1,0 +1,54 @@
+{
+ "tagline": "tren-geltokiak eta geralekuak",
+ "singular": "Geltokia edo geralekua",
+ "fields": {
+  "railway": "Mota",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "toilets": "Komuna",
+  "operator": "Operadorea",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa"
+ },
+ "reports": {
+  "ok": "✅ Trenak hemen gelditzen dira",
+  "closed": "⛔ Itxita edo trenik ez",
+  "damaged": "🛠️ Zerbitzuak hautsita"
+ },
+ "landing": {
+  "headline": "Non dago geltokia?",
+  "lead": "Errumaniako tren-geltokiak eta geralekuak, OpenStreetMap-en arabera. Mapako puntu batek ez du esan nahi gaur egun trenak bertan gelditzen direnik.",
+  "cards": [
+   [
+    "🚉",
+    "Geltokiak eta geralekuak",
+    "Bilatu hurbilena eta ireki nabigazioa."
+   ],
+   [
+    "⛔",
+    "Trenik ez?",
+    "Jakinarazi itxitako edo erabiltzen ez den geraleku bat."
+   ]
+  ],
+  "faq": [
+   [
+    "Non daude ordutegiak?",
+    "Tren-operadoreen edo CFRren iturri ofizialetan. Aplikazioak ez du ordutegirik."
+   ],
+   [
+    "Datuak osoak dira?",
+    "Ez. OpenStreetMap-etik datoz eta baliteke gauzak falta izatea edo geraleku zaharrak agertzea."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "station": "geltokia",
+  "halt": "geralekua"
+ },
+ "filters": {
+  "wc": "🚻 Komuna",
+  "wheel": "♿ Irisgarria"
+ }
+}

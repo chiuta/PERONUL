@@ -1,0 +1,54 @@
+{
+ "tagline": "iziteshi nezindawo zokuma zezitimela",
+ "singular": "Isiteshi noma indawo yokuma",
+ "fields": {
+  "railway": "Uhlobo",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "toilets": "Indlu yangasese",
+  "operator": "Umsebenzisi ophethe",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo"
+ },
+ "reports": {
+  "ok": "✅ Izitimela ziyema lapha",
+  "closed": "⛔ Kuvaliwe noma azikho izitimela",
+  "damaged": "🛠️ Izinsiza ziphukile"
+ },
+ "landing": {
+  "headline": "Sikuphi isiteshi?",
+  "lead": "Iziteshi nezindawo zokuma zezitimela eRomania, ngokusho kwe-OpenStreetMap. Iphuzu emephini alisho ukuthi izitimela ziyema lapho namuhla.",
+  "cards": [
+   [
+    "🚉",
+    "Iziteshi nezindawo zokuma",
+    "Thola eseduze kakhulu bese uvula izinkomba."
+   ],
+   [
+    "⛔",
+    "Azikho izitimela?",
+    "Bika indawo yokuma evaliwe noma engasetshenziswa."
+   ]
+  ],
+  "faq": [
+   [
+    "Zikuphi izikhathi zezitimela?",
+    "Ezinkampanini zezitimela noma emithonjeni esemthethweni ye-CFR. I-app ayinazo izikhathi zezitimela."
+   ],
+   [
+    "Ingabe idatha iphelele?",
+    "Cha. Ivela ku-OpenStreetMap futhi kungenzeka ishiye izinto noma ibale izindawo zokuma ezindala."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "station": "isiteshi",
+  "halt": "indawo yokuma"
+ },
+ "filters": {
+  "wc": "🚻 Indlu yangasese",
+  "wheel": "♿ Iyafinyeleleka"
+ }
+}

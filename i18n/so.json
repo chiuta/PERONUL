@@ -1,0 +1,54 @@
+{
+ "tagline": "saldhigyada iyo joogsiyada tareenka",
+ "singular": "Saldhig ama joogsi",
+ "fields": {
+  "railway": "Nooca",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "toilets": "Musqul",
+  "operator": "Hawlwadeenka",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Tareennadu halkan way istaagaan",
+  "closed": "⛔ Wuu xiran yahay ama tareen ma jiro",
+  "damaged": "🛠️ Adeegyadu way jaban yihiin"
+ },
+ "landing": {
+  "headline": "Xaggee yahay saldhiggu?",
+  "lead": "Saldhigyada iyo joogsiyada tareenka ee Romania, sida OpenStreetMap. Bar khariidadda ku taal macnaheedu maaha in tareennadu maanta halkaas istaagaan.",
+  "cards": [
+   [
+    "🚉",
+    "Saldhigyo iyo joogsiyo",
+    "Hel kan ugu dhow oo fur jihaynta."
+   ],
+   [
+    "⛔",
+    "Tareen ma jiro?",
+    "Soo sheeg joogsi xiran ama aan la isticmaalin."
+   ]
+  ],
+  "faq": [
+   [
+    "Xaggee yihiin jadwallada?",
+    "Shirkadaha tareennada ama ilaha rasmiga ah ee CFR. App-ku jadwal ma hayo."
+   ],
+   [
+    "Xogtu ma dhammaystiran tahay?",
+    "Maya. Waxay ka timaaddaa OpenStreetMap, waxaana laga yaabaa inay wax ka maqan yihiin ama ay ku jiraan joogsiyo duug ah."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "station": "saldhig",
+  "halt": "joogsi"
+ },
+ "filters": {
+  "wc": "🚻 Musqul",
+  "wheel": "♿ Waa la geli karaa"
+ }
+}
