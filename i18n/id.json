@@ -1,0 +1,54 @@
+{
+ "tagline": "stasiun dan perhentian kereta",
+ "singular": "Stasiun atau perhentian",
+ "fields": {
+  "railway": "Jenis",
+  "wheelchair": "Akses kursi roda",
+  "toilets": "Toilet",
+  "operator": "Operator",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon"
+ },
+ "reports": {
+  "ok": "✅ Kereta berhenti di sini",
+  "closed": "⛔ Tutup atau tidak ada kereta",
+  "damaged": "🛠️ Fasilitas rusak"
+ },
+ "landing": {
+  "headline": "Di mana stasiunnya?",
+  "lead": "Stasiun dan perhentian kereta di Rumania menurut OpenStreetMap. Titik di peta tidak berarti kereta masih berhenti di sana.",
+  "cards": [
+   [
+    "🚉",
+    "Stasiun dan perhentian",
+    "Temukan yang terdekat dan buka navigasi."
+   ],
+   [
+    "⛔",
+    "Tidak ada kereta?",
+    "Laporkan perhentian yang tutup atau tidak dipakai."
+   ]
+  ],
+  "faq": [
+   [
+    "Di mana jadwalnya?",
+    "Di operator kereta atau sumber resmi CFR. Aplikasi tidak memuat jadwal."
+   ],
+   [
+    "Apakah datanya lengkap?",
+    "Tidak. Berasal dari OpenStreetMap, bisa ada yang terlewat atau mencantumkan perhentian lama."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "station": "stasiun",
+  "halt": "perhentian"
+ },
+ "filters": {
+  "wc": "🚻 Toilet",
+  "wheel": "♿ Dapat diakses"
+ }
+}
