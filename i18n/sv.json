@@ -1,0 +1,54 @@
+{
+ "tagline": "järnvägsstationer och hållplatser",
+ "singular": "Station eller hållplats",
+ "fields": {
+  "railway": "Typ",
+  "wheelchair": "Rullstolsanpassat",
+  "toilets": "Toalett",
+  "operator": "Operatör",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Tågen stannar här",
+  "closed": "⛔ Stängd eller inga tåg",
+  "damaged": "🛠️ Trasiga faciliteter"
+ },
+ "landing": {
+  "headline": "Var ligger stationen?",
+  "lead": "Järnvägsstationer och hållplatser i Rumänien enligt OpenStreetMap. En punkt på kartan betyder inte att tåg stannar där i dag.",
+  "cards": [
+   [
+    "🚉",
+    "Stationer och hållplatser",
+    "Hitta den närmaste och starta navigeringen."
+   ],
+   [
+    "⛔",
+    "Inga tåg?",
+    "Rapportera en stängd eller oanvänd hållplats."
+   ]
+  ],
+  "faq": [
+   [
+    "Var finns tidtabellerna?",
+    "Hos tågbolagen eller officiella CFR-källor. Appen har inga tidtabeller."
+   ],
+   [
+    "Är data kompletta?",
+    "Nej. De kommer från OpenStreetMap och kan missa saker eller visa nedlagda hållplatser."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "station": "station",
+  "halt": "hållplats"
+ },
+ "filters": {
+  "wc": "🚻 Toalett",
+  "wheel": "♿ Tillgänglig"
+ }
+}

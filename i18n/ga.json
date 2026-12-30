@@ -1,0 +1,54 @@
+{
+ "tagline": "stáisiúin agus stadanna traenach",
+ "singular": "Stáisiún nó stad",
+ "fields": {
+  "railway": "Cineál",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "toilets": "Leithreas",
+  "operator": "Oibreoir",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón"
+ },
+ "reports": {
+  "ok": "✅ Stopann traenacha anseo",
+  "closed": "⛔ Dúnta nó gan traenacha",
+  "damaged": "🛠️ Áiseanna briste"
+ },
+ "landing": {
+  "headline": "Cá bhfuil an stáisiún?",
+  "lead": "Stáisiúin agus stadanna traenach sa Rómáin, de réir OpenStreetMap. Ní chiallaíonn pointe ar an léarscáil go stopann traenacha ann inniu.",
+  "cards": [
+   [
+    "🚉",
+    "Stáisiúin agus stadanna",
+    "Aimsigh an ceann is gaire agus oscail loingseoireacht."
+   ],
+   [
+    "⛔",
+    "Gan traenacha?",
+    "Tuairiscigh stad dúnta nó nach n-úsáidtear."
+   ]
+  ],
+  "faq": [
+   [
+    "Cá bhfuil na hamchláir?",
+    "Ag na hoibreoirí iarnróid nó i bhfoinsí oifigiúla CFR. Níl amchláir san aip."
+   ],
+   [
+    "An bhfuil na sonraí iomlán?",
+    "Níl. Is ó OpenStreetMap iad agus d’fhéadfadh rudaí a bheith ar iarraidh nó seanstadanna a bheith luaite."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "station": "stáisiún",
+  "halt": "stad"
+ },
+ "filters": {
+  "wc": "🚻 Leithreas",
+  "wheel": "♿ Inrochtana"
+ }
+}

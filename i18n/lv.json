@@ -1,0 +1,54 @@
+{
+ "tagline": "dzelzceļa stacijas un pieturas",
+ "singular": "Stacija vai pieturas punkts",
+ "fields": {
+  "railway": "Tips",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "toilets": "Tualete",
+  "operator": "Apsaimniekotājs",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis"
+ },
+ "reports": {
+  "ok": "✅ Vilcieni šeit pietur",
+  "closed": "⛔ Slēgta vai vilcienu nav",
+  "damaged": "🛠️ Aprīkojums bojāts"
+ },
+ "landing": {
+  "headline": "Kur ir stacija?",
+  "lead": "Dzelzceļa stacijas un pieturas Rumānijā pēc OpenStreetMap. Punkts kartē nenozīmē, ka vilcieni tur šodien pietur.",
+  "cards": [
+   [
+    "🚉",
+    "Stacijas un pieturas",
+    "Atrodi tuvāko un atver navigāciju."
+   ],
+   [
+    "⛔",
+    "Nav vilcienu?",
+    "Ziņo par slēgtu vai neizmantotu pieturu."
+   ]
+  ],
+  "faq": [
+   [
+    "Kur ir kursēšanas saraksti?",
+    "Pie pārvadātājiem vai CFR oficiālajos avotos. Lietotnē sarakstu nav."
+   ],
+   [
+    "Vai dati ir pilnīgi?",
+    "Nē. Tie ņemti no OpenStreetMap, un kaut kas var trūkt vai rādīties vecas pieturas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "station": "stacija",
+  "halt": "pieturas punkts"
+ },
+ "filters": {
+  "wc": "🚻 Tualete",
+  "wheel": "♿ Pieejams"
+ }
+}

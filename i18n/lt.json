@@ -1,0 +1,54 @@
+{
+ "tagline": "geležinkelio stotys ir stotelės",
+ "singular": "Stotis ar stotelė",
+ "fields": {
+  "railway": "Tipas",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "toilets": "Tualetas",
+  "operator": "Operatorius",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas"
+ },
+ "reports": {
+  "ok": "✅ Traukiniai stoja",
+  "closed": "⛔ Uždaryta ar nėra traukinių",
+  "damaged": "🛠️ Įranga sugedusi"
+ },
+ "landing": {
+  "headline": "Kur stotis?",
+  "lead": "Geležinkelio stotys ir stotelės Rumunijoje pagal OpenStreetMap. Taškas žemėlapyje nereiškia, kad traukiniai ten šiandien stoja.",
+  "cards": [
+   [
+    "🚉",
+    "Stotys ir stotelės",
+    "Raskite artimiausią ir atverkite navigaciją."
+   ],
+   [
+    "⛔",
+    "Nėra traukinių?",
+    "Praneškite apie uždarytą ar nenaudojamą stotelę."
+   ]
+  ],
+  "faq": [
+   [
+    "Kur tvarkaraščiai?",
+    "Pas vežėjus ar oficialiuose CFR šaltiniuose. Programėlėje tvarkaraščių nėra."
+   ],
+   [
+    "Ar duomenys pilni?",
+    "Ne. Jie iš OpenStreetMap, todėl kai ko gali trūkti arba būti rodomos senos stotelės."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "station": "stotis",
+  "halt": "stotelė"
+ },
+ "filters": {
+  "wc": "🚻 Tualetas",
+  "wheel": "♿ Pritaikyta"
+ }
+}

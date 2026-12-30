@@ -1,0 +1,54 @@
+{
+ "tagline": "rautatieasemat ja seisakkeet",
+ "singular": "Asema tai seisake",
+ "fields": {
+  "railway": "Tyyppi",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "toilets": "WC",
+  "operator": "Ylläpitäjä",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin"
+ },
+ "reports": {
+  "ok": "✅ Junat pysähtyvät",
+  "closed": "⛔ Suljettu tai ei junia",
+  "damaged": "🛠️ Palvelut rikki"
+ },
+ "landing": {
+  "headline": "Missä asema on?",
+  "lead": "Romanian rautatieasemat ja seisakkeet OpenStreetMapin mukaan. Piste kartalla ei tarkoita, että junat pysähtyvät siellä nykyään.",
+  "cards": [
+   [
+    "🚉",
+    "Asemat ja seisakkeet",
+    "Löydä lähin ja avaa navigointi."
+   ],
+   [
+    "⛔",
+    "Ei junia?",
+    "Ilmoita suljetusta tai käyttämättömästä seisakkeesta."
+   ]
+  ],
+  "faq": [
+   [
+    "Missä aikataulut ovat?",
+    "Rautatieyhtiöiltä tai CFR:n virallisista lähteistä. Sovelluksessa ei ole aikatauluja."
+   ],
+   [
+    "Ovatko tiedot täydellisiä?",
+    "Eivät. Ne tulevat OpenStreetMapista, ja jotain voi puuttua tai vanhoja seisakkeita näkyä."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "station": "asema",
+  "halt": "seisake"
+ },
+ "filters": {
+  "wc": "🚻 WC",
+  "wheel": "♿ Esteetön"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "železniške postaje in postajališča",
+ "singular": "Postaja ali postajališče",
+ "fields": {
+  "railway": "Vrsta",
+  "wheelchair": "Dostop z vozičkom",
+  "toilets": "Stranišče",
+  "operator": "Upravljavec",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Vlaki tu ustavljajo",
+  "closed": "⛔ Zaprto ali brez vlakov",
+  "damaged": "🛠️ Oprema pokvarjena"
+ },
+ "landing": {
+  "headline": "Kje je postaja?",
+  "lead": "Železniške postaje in postajališča v Romuniji po OpenStreetMap. Točka na zemljevidu ne pomeni, da vlaki tam danes ustavljajo.",
+  "cards": [
+   [
+    "🚉",
+    "Postaje in postajališča",
+    "Poiščite najbližjo in odprite navigacijo."
+   ],
+   [
+    "⛔",
+    "Ni vlakov?",
+    "Sporočite zaprto ali neuporabljano postajališče."
+   ]
+  ],
+  "faq": [
+   [
+    "Kje so vozni redi?",
+    "Pri prevoznikih ali v uradnih virih CFR. Aplikacija nima voznih redov."
+   ],
+   [
+    "So podatki popolni?",
+    "Ne. Izhajajo iz OpenStreetMap, zato lahko kaj manjka ali so navedena stara postajališča."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "station": "postaja",
+  "halt": "postajališče"
+ },
+ "filters": {
+  "wc": "🚻 Stranišče",
+  "wheel": "♿ Dostopno"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "stazzjonijiet u waqfiet tal-ferrovija",
+ "singular": "Stazzjon jew waqfa",
+ "fields": {
+  "railway": "Tip",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "toilets": "Tojlit",
+  "operator": "Operatur",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Il-ferroviji jieqfu hawn",
+  "closed": "⛔ Magħluq jew bla ferroviji",
+  "damaged": "🛠️ Faċilitajiet miksura"
+ },
+ "landing": {
+  "headline": "Fejn hu l-istazzjon?",
+  "lead": "Stazzjonijiet u waqfiet tal-ferrovija fir-Rumanija, skont OpenStreetMap. Punt fuq il-mappa ma jfissirx li l-ferroviji jieqfu hemm illum.",
+  "cards": [
+   [
+    "🚉",
+    "Stazzjonijiet u waqfiet",
+    "Sib l-eqreb wieħed u iftaħ in-navigazzjoni."
+   ],
+   [
+    "⛔",
+    "Bla ferroviji?",
+    "Irrapporta waqfa magħluqa jew mhux użata."
+   ]
+  ],
+  "faq": [
+   [
+    "Fejn huma l-orarji?",
+    "Għand l-operaturi ferrovjarji jew sorsi uffiċjali CFR. L-app m’għandhiex orarji."
+   ],
+   [
+    "Id-data kompluta?",
+    "Le. Tiġi minn OpenStreetMap u jista’ jkun hemm nuqqasijiet jew waqfiet qodma."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "station": "stazzjon",
+  "halt": "waqfa"
+ },
+ "filters": {
+  "wc": "🚻 Tojlit",
+  "wheel": "♿ Aċċessibbli"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "raudteejaamad ja peatused",
+ "singular": "Jaam või peatus",
+ "fields": {
+  "railway": "Tüüp",
+  "wheelchair": "Ratastooliga ligipääs",
+  "toilets": "Tualett",
+  "operator": "Haldaja",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Rongid peatuvad siin",
+  "closed": "⛔ Suletud või ronge pole",
+  "damaged": "🛠️ Seadmed katki"
+ },
+ "landing": {
+  "headline": "Kus on jaam?",
+  "lead": "Rumeenia raudteejaamad ja peatused OpenStreetMapi järgi. Punkt kaardil ei tähenda, et rongid seal praegu peatuvad.",
+  "cards": [
+   [
+    "🚉",
+    "Jaamad ja peatused",
+    "Leia lähim ja käivita navigatsioon."
+   ],
+   [
+    "⛔",
+    "Ronge pole?",
+    "Teata suletud või kasutamata peatusest."
+   ]
+  ],
+  "faq": [
+   [
+    "Kus on sõiduplaanid?",
+    "Raudteeoperaatoritelt või CFR-i ametlikest allikatest. Rakenduses sõiduplaane pole."
+   ],
+   [
+    "Kas andmed on täielikud?",
+    "Ei. Need pärinevad OpenStreetMapist ning midagi võib puududa või näha olla vanu peatusi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "station": "jaam",
+  "halt": "peatus"
+ },
+ "filters": {
+  "wc": "🚻 Tualett",
+  "wheel": "♿ Ligipääsetav"
+ }
+}

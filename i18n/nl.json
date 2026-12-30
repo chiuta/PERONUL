@@ -1,0 +1,54 @@
+{
+ "tagline": "stations en haltes",
+ "singular": "Station of halte",
+ "fields": {
+  "railway": "Type",
+  "wheelchair": "Rolstoeltoegang",
+  "toilets": "Toilet",
+  "operator": "Exploitant",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Treinen stoppen hier",
+  "closed": "⛔ Gesloten of geen treinen",
+  "damaged": "🛠️ Voorzieningen kapot"
+ },
+ "landing": {
+  "headline": "Waar is het station?",
+  "lead": "Stations en haltes in Roemenië volgens OpenStreetMap. Een punt op de kaart betekent niet dat er nu treinen stoppen.",
+  "cards": [
+   [
+    "🚉",
+    "Stations en haltes",
+    "Vind het dichtstbijzijnde en start de navigatie."
+   ],
+   [
+    "⛔",
+    "Geen treinen?",
+    "Meld een gesloten of ongebruikte halte."
+   ]
+  ],
+  "faq": [
+   [
+    "Waar staan de dienstregelingen?",
+    "Bij de spoorwegmaatschappijen of de officiële CFR-bronnen. De app heeft geen dienstregelingen."
+   ],
+   [
+    "Zijn de gegevens volledig?",
+    "Nee. Ze komen uit OpenStreetMap en kunnen dingen missen of oude haltes tonen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "station": "station",
+  "halt": "halte"
+ },
+ "filters": {
+  "wc": "🚻 Toilet",
+  "wheel": "♿ Toegankelijk"
+ }
+}

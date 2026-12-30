@@ -1,0 +1,54 @@
+{
+ "tagline": "stationer og trinbrætter",
+ "singular": "Station eller trinbræt",
+ "fields": {
+  "railway": "Type",
+  "wheelchair": "Kørestolsadgang",
+  "toilets": "Toilet",
+  "operator": "Operatør",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Togene standser her",
+  "closed": "⛔ Lukket eller ingen tog",
+  "damaged": "🛠️ Faciliteter defekte"
+ },
+ "landing": {
+  "headline": "Hvor er stationen?",
+  "lead": "Stationer og trinbrætter i Rumænien ifølge OpenStreetMap. Et punkt på kortet betyder ikke, at togene standser dér i dag.",
+  "cards": [
+   [
+    "🚉",
+    "Stationer og trinbrætter",
+    "Find den nærmeste, og start navigationen."
+   ],
+   [
+    "⛔",
+    "Ingen tog?",
+    "Indberet et lukket eller ubrugt trinbræt."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvor er køreplanerne?",
+    "Hos togselskaberne eller de officielle CFR-kilder. Appen har ingen køreplaner."
+   ],
+   [
+    "Er dataene komplette?",
+    "Nej. De kommer fra OpenStreetMap og kan mangle noget eller vise nedlagte trinbrætter."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "station": "station",
+  "halt": "trinbræt"
+ },
+ "filters": {
+  "wc": "🚻 Toilet",
+  "wheel": "♿ Tilgængelig"
+ }
+}
