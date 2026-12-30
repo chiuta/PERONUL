@@ -1,0 +1,54 @@
+{
+ "tagline": "stesheni na vituo vya treni",
+ "singular": "Stesheni au kituo",
+ "fields": {
+  "railway": "Aina",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "toilets": "Choo",
+  "operator": "Mwendeshaji",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu"
+ },
+ "reports": {
+  "ok": "✅ Treni zinasimama hapa",
+  "closed": "⛔ Imefungwa au hakuna treni",
+  "damaged": "🛠️ Huduma zimeharibika"
+ },
+ "landing": {
+  "headline": "Stesheni iko wapi?",
+  "lead": "Stesheni na vituo vya treni nchini Romania kwa mujibu wa OpenStreetMap. Alama kwenye ramani haimaanishi treni zinasimama hapo leo.",
+  "cards": [
+   [
+    "🚉",
+    "Stesheni na vituo",
+    "Tafuta iliyo karibu na ufungue uelekezaji."
+   ],
+   [
+    "⛔",
+    "Hakuna treni?",
+    "Ripoti kituo kilichofungwa au kisichotumika."
+   ]
+  ],
+  "faq": [
+   [
+    "Ratiba ziko wapi?",
+    "Kwa waendeshaji wa reli au vyanzo rasmi vya CFR. Programu haina ratiba."
+   ],
+   [
+    "Je, data ni kamili?",
+    "Hapana. Inatoka OpenStreetMap na inaweza kukosa vitu au kuorodhesha vituo vya zamani."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "station": "stesheni",
+  "halt": "kituo kidogo"
+ },
+ "filters": {
+  "wc": "🚻 Choo",
+  "wheel": "♿ Inafikika"
+ }
+}
