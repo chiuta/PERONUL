@@ -1,0 +1,54 @@
+{
+ "tagline": "jernbanestasjoner og holdeplasser",
+ "singular": "Stasjon eller holdeplass",
+ "fields": {
+  "railway": "Type",
+  "wheelchair": "Rullestoltilgang",
+  "toilets": "Toalett",
+  "operator": "Operatør",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Togene stopper her",
+  "closed": "⛔ Stengt eller ingen tog",
+  "damaged": "🛠️ Fasiliteter ødelagt"
+ },
+ "landing": {
+  "headline": "Hvor er stasjonen?",
+  "lead": "Jernbanestasjoner og holdeplasser i Romania, ifølge OpenStreetMap. Et punkt på kartet betyr ikke at togene stopper der i dag.",
+  "cards": [
+   [
+    "🚉",
+    "Stasjoner og holdeplasser",
+    "Finn den nærmeste og åpne navigasjonen."
+   ],
+   [
+    "⛔",
+    "Ingen tog?",
+    "Meld fra om en stengt eller nedlagt holdeplass."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvor finner jeg rutetidene?",
+    "Hos togselskapene eller offisielle CFR-kilder. Appen har ingen rutetider."
+   ],
+   [
+    "Er dataene komplette?",
+    "Nei. De kommer fra OpenStreetMap og kan mangle ting eller liste opp gamle holdeplasser."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "station": "stasjon",
+  "halt": "holdeplass"
+ },
+ "filters": {
+  "wc": "🚻 Toalett",
+  "wheel": "♿ Tilgjengelig"
+ }
+}

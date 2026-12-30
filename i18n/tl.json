@@ -1,0 +1,54 @@
+{
+ "tagline": "mga estasyon at hintuan ng tren",
+ "singular": "Estasyon o hintuan",
+ "fields": {
+  "railway": "Uri",
+  "wheelchair": "Access sa wheelchair",
+  "toilets": "Palikuran",
+  "operator": "Operator",
+  "opening_hours": "Oras",
+  "phone": "Telepono"
+ },
+ "reports": {
+  "ok": "✅ Humihinto rito ang mga tren",
+  "closed": "⛔ Sarado o walang tren",
+  "damaged": "🛠️ Sira ang mga pasilidad"
+ },
+ "landing": {
+  "headline": "Nasaan ang estasyon?",
+  "lead": "Mga estasyon at hintuan ng tren sa Romania, ayon sa OpenStreetMap. Ang punto sa mapa ay hindi nangangahulugang may humihintong tren doon ngayon.",
+  "cards": [
+   [
+    "🚉",
+    "Mga estasyon at hintuan",
+    "Hanapin ang pinakamalapit at buksan ang navigation."
+   ],
+   [
+    "⛔",
+    "Walang tren?",
+    "Iulat ang sarado o hindi ginagamit na hintuan."
+   ]
+  ],
+  "faq": [
+   [
+    "Nasaan ang mga iskedyul?",
+    "Sa mga kompanya ng tren o opisyal na pinagmulan ng CFR. Walang iskedyul ang app."
+   ],
+   [
+    "Kumpleto ba ang datos?",
+    "Hindi. Galing ito sa OpenStreetMap at maaaring may kulang o naglilista ng mga lumang hintuan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "station": "estasyon",
+  "halt": "hintuan"
+ },
+ "filters": {
+  "wc": "🚻 Palikuran",
+  "wheel": "♿ Accessible"
+ }
+}
