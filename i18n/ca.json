@@ -1,0 +1,54 @@
+{
+ "tagline": "estacions i baixadors",
+ "singular": "Estació o baixador",
+ "fields": {
+  "railway": "Tipus",
+  "wheelchair": "Accés amb cadira de rodes",
+  "toilets": "Lavabo",
+  "operator": "Operador",
+  "opening_hours": "Horari",
+  "phone": "Telèfon"
+ },
+ "reports": {
+  "ok": "✅ El tren hi para",
+  "closed": "⛔ Tancat o sense trens",
+  "damaged": "🛠️ Serveis avariats"
+ },
+ "landing": {
+  "headline": "On és l'estació?",
+  "lead": "Estacions i baixadors de Romania segons OpenStreetMap. Un punt al mapa no vol dir que avui hi pari el tren.",
+  "cards": [
+   [
+    "🚉",
+    "Estacions i baixadors",
+    "Trobeu el més proper i obriu la navegació."
+   ],
+   [
+    "⛔",
+    "No hi ha tren?",
+    "Informeu d'un baixador tancat o en desús."
+   ]
+  ],
+  "faq": [
+   [
+    "On són els horaris?",
+    "A l'operador ferroviari o a les fonts oficials de CFR. L'aplicació no té horaris."
+   ],
+   [
+    "Les dades són completes?",
+    "No. Venen d'OpenStreetMap; en poden faltar o hi pot haver baixadors antics."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "station": "estació",
+  "halt": "baixador"
+ },
+ "filters": {
+  "wc": "🚻 Lavabo",
+  "wheel": "♿ Accessible"
+ }
+}
